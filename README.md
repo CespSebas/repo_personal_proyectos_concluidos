@@ -11,7 +11,7 @@ Desarrollador full-stack con formación en Lean Six Sigma. Este repositorio reú
 | Carnices | Sistema full-stack de gestión para un emprendimiento | Angular · Node.js · Prisma · MySQL | [público](https://github.com/CespSebas/carnices-showcase) | [ver](proyectos/carnices.md) |
 | Panel de Facturas | Automatización de la facturación electrónica de Hacienda | Python · watchdog · IMAP/SMTP | [público](https://github.com/CespSebas/panel-facturas-carnices) | [ver](proyectos/panel-facturas-carnices.md) |
 | Comercializadora Caces de Oro | Sitio web de catálogo para una empresa | HTML · CSS · JavaScript | [público](https://github.com/CespSebas/comercializadora-caces-de-oro-showcase) | [ver](proyectos/comercializadora-caces-de-oro.md) |
-| App de Operaciones — Unicomer | Práctica profesional (en curso): migración de una app interna a arquitectura web | Angular · Java 21 · Spring Boot · PostgreSQL | privado | [ver](proyectos/app-operaciones-unicomer.md) |
+| App de Operaciones — Unicomer | Práctica profesional: migración de una app interna a arquitectura web | Angular · Java 21 · Spring Boot · PostgreSQL | privado | [ver](proyectos/app-operaciones-unicomer.md) |
 | Motor de reglas de promociones | Proyecto personal: reglas de promociones y reportes de margen | C# · .NET · SQL Server | privado | [ver](proyectos/motor-promociones.md) |
 | E-commerce con panel multi-rol | Proyecto universitario: portal con roles y despliegue en Docker | Angular · NestJS · Docker | privado | [ver](proyectos/ecommerce-multirol.md) |
 
