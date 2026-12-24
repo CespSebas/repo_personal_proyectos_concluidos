@@ -1,6 +1,6 @@
 # Línea de embutidos: HMI + PLC simulado
 
-**Código:** público → [linea-embutidos-hmi/](../linea-embutidos-hmi/)
+**Código:** público → [codigo/linea-embutidos-hmi/](../codigo/linea-embutidos-hmi/)
 **Tipo:** automatización industrial (simulación) · **Estado:** en curso
 
 ## Resumen

@@ -1,4 +1,8 @@
+# El sitio del portafolio vive en portafolio-web/.
+# "base" hace que Netlify instale y compile dentro de esa carpeta;
+# "publish" es relativo a la base.
 [build]
+  base = "portafolio-web"
   command = "npm run build"
   publish = "dist"
 
