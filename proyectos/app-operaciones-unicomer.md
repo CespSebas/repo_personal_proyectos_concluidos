@@ -1,7 +1,7 @@
 # App de Operaciones — Unicomer
 
 **Código:** privado (propiedad de la empresa)
-**Tipo:** aplicación web full-stack · **Estado:** en curso (práctica profesional)
+**Tipo:** aplicación web full-stack · **Estado:** concluido (práctica profesional)
 
 ## Resumen
 

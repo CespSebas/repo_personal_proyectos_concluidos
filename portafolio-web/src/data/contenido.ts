@@ -132,12 +132,11 @@ export const experiencia: Experiencia[] = [
   {
     puesto: 'Desarrollador de Software (práctica profesional)',
     empresa: 'Grupo Unicomer',
-    periodo: 'Sep 2026 – actualidad',
-    actual: true,
+    periodo: 'Sep 2026 – Dic 2026',
     logros: [
-      'Lidero un proyecto para el área de Operaciones con Angular, Java y PostgreSQL, de requerimientos a entrega.',
-      'Desarrollo integraciones y consumo de servicios REST, con migraciones de base de datos mediante Flyway y Maven.',
-      'Traduzco procesos de Operaciones en funcionalidades, priorizando con Lean Six Sigma los flujos de mayor impacto.',
+      'Lideré un proyecto para el área de Operaciones con Angular, Java y PostgreSQL, de requerimientos a entrega.',
+      'Desarrollé integraciones y consumo de servicios REST, con migraciones de base de datos mediante Flyway y Maven.',
+      'Traduje procesos de Operaciones en funcionalidades, priorizando con Lean Six Sigma los flujos de mayor impacto.',
     ],
   },
   {
